@@ -3,8 +3,8 @@ module jk_ff (
   input wire rst_n,
   input wire j,
   input wire k,
-  input wire q,
-  input wire q_bar
+  output reg q,
+  output wire q_bar
 );
   always @(posedge clk) begin
     if(!rst_n)
