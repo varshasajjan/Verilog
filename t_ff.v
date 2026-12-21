@@ -2,7 +2,7 @@ module t_ff (
   input wire clk,
   input wire rst_n,
   input wire t,
-  input wire q,
+  output reg q,
   output wire q_bar
 );
   always @(posedge clk) begin
